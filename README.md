@@ -20,13 +20,13 @@ This utility wraps `@jspm/generator` with a multi-strategy resolution layer:
 
 ```bash
 # Run with defaults (looks for node_modules in current dir, outputs to importmap.importmap)
-node scripts/import-map-generator/cli.ts
+node cli.ts
 
 # Specify concurrency
-node scripts/import-map-generator/cli.ts --concurrency 20
+node cli.ts --concurrency 20
 
 # Include devDependencies
-node scripts/import-map-generator/cli.ts --dev
+node cli.ts --dev
 ```
 
 ### Library
